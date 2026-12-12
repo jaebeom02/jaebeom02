@@ -72,4 +72,4 @@ Python과 Java를 활용해 데이터를 서비스로 연결하는 백엔드를 
 - [Spring Boot 게시판 CRUD API 실습](https://github.com/jaebeom02/comwith-api-session) — Spring Data JPA, H2, Docker 기반 API 학습
 - [Java의 정석 스터디](https://github.com/jaebeom02/2025-JavaJungsuk4-Study) — Java 학습 내용 정리 및 스터디
 - [알고리즘 문제 풀이](https://github.com/jaebeom02/Baekjoon-Study) — C++ 문제 풀이 기록
-- [Java Spring 공부](https://github.com/jaebeom02/Spring_Study) - 인프런 김영한 Spring 강의 정리
+- [Java Spring 공부](https://github.com/jaebeom02/Spring_Study) — 인프런 김영한 Spring 강의 정리
