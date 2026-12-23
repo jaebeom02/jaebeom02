@@ -1,6 +1,6 @@
 # 김재범 | Backend & Data
 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=jaebeom3988)]
+![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=jaebeom3988)
 
 Python과 Java를 활용해 데이터를 서비스로 연결하는 백엔드를 개발해 왔습니다.  
 주가예측·경제 뉴스 서비스, 음성 기반 서비스, IoT 프로젝트를 경험했습니다.
